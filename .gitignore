@@ -31,3 +31,4 @@ keys/
 
 # Lo propio de cada caja (11-dic-2026): kamailio-out/kamailio-in en las cajas con Kamailio. Ver pjsip.conf.
 pjsip_caja.conf
+extensions_caja.conf
