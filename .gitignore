@@ -32,3 +32,5 @@ keys/
 # Lo propio de cada caja (11-dic-2026): kamailio-out/kamailio-in en las cajas con Kamailio. Ver pjsip.conf.
 pjsip_caja.conf
 extensions_caja.conf
+# El enlace a salida-kamailio/ de las cajas con Kamailio (11-dic-2026): lo crea cada caja. Ver extensions_frisis.conf.
+salida-caja
